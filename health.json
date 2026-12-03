@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T07:53:21Z",
+ "checked_at": "2026-12-03T10:59:29Z",
  "checks": [
   {
    "detail": "200",
@@ -8,8 +8,18 @@
   },
   {
    "detail": "200",
-   "name": "Site: privacy page",
+   "name": "Site: privacy redirect",
    "ok": true
+  },
+  {
+   "detail": "answered 404 (expected 200 with the page text) after 4 tries",
+   "name": "Site: Rafael privacy policy",
+   "ok": false
+  },
+  {
+   "detail": "answered 404 (expected 200 with the page text) after 4 tries",
+   "name": "Site: Kids Browser privacy policy",
+   "ok": false
   },
   {
    "detail": "200, certificate 69 days left",
@@ -32,10 +42,10 @@
    "ok": false
   }
  ],
- "consecutive_attention": 33,
+ "consecutive_attention": 34,
  "last_ok_at": "2026-11-15T07:35:21Z",
- "reason": "Android download: latest Rafael APK: releases API answered 404; last good Rafael-v0.5.1-poc.apk also fails (404); Android download: latest Rafael Kids Browser APK: releases API answered 404; last good Rafael-Kids-Browser-v0.2.0-poc.apk also fails (404)",
- "run": "https://github.com/OriginalSolution/rafael-site/actions/runs/47061652171",
+ "reason": "Site: Rafael privacy policy: answered 404 (expected 200 with the page text) after 4 tries; Site: Kids Browser privacy policy: answered 404 (expected 200 with the page text) after 4 tries; Android download: latest Rafael APK: releases API answered 404; last good Rafael-v0.5.1-poc.apk also fails (404); Android download: latest Rafael Kids Browser APK: releases API answered 404; last good Rafael-Kids-Browser-v0.2.0-poc.apk also fails (404)",
+ "run": "https://github.com/OriginalSolution/rafael-site/actions/runs/47091466318",
  "service": "userafael.com",
  "status": "attention"
 }
