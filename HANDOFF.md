@@ -14,7 +14,7 @@ This note assumes you know nothing about the project. **It contains no passwords
 - **Emergency calls are always reachable.** Chosen numbers (for example, family) can be marked "always reachable".
 - **Honest-limits copy everywhere.** Never claim Rafael can't be bypassed, and say what it can't do. Examples: usage-based app blocking reacts after a split second, and texts from blocked numbers aren't blocked.
 - **Brand:** hot orange with glossy black glassmorphism and the **wing-R** mark. The light theme is an "angelic" warm white. Chosen designs: Halo (dark), Angelic white (light), the "Shield wings" blocked screen, a Cards commitment screen, a PIN pad setup code, and a pledge with a hold-to-start button.
-- Website: **https://userafael.com** (landing page, "For parents" section, FAQ, privacy page, testimonials area).
+- Website: **https://userafael.com** (landing page, "For parents" section, FAQ, privacy policies at /privacy/ and /kids-browser/privacy/, testimonials area).
 
 **Rafael Kids Browser** is a sister app: an Android **web browser for children**.
 
@@ -51,7 +51,7 @@ All are owned by GitHub account **OriginalSolution**, all are **public**, and al
 
 | Repo | What | Deploy / release |
 |---|---|---|
-| [rafael-site](https://github.com/OriginalSolution/rafael-site) | Static landing page (`index.html`, `styles.css`, `main.js`, `privacy.html`, `testimonials.json`, `assets/`, `CNAME` = `userafael.com`, `.nojekyll`). | **GitHub Pages from `main` (root)**. A push to `main` deploys. The monitor lives in `.github/`. |
+| [rafael-site](https://github.com/OriginalSolution/rafael-site) | Static landing page (`index.html`, `styles.css`, `main.js`, `privacy/`, `kids-browser/privacy/`, `privacy.html` (redirect), `testimonials.json`, `assets/`, `CNAME` = `userafael.com`, `.nojekyll`). | **GitHub Pages from `main` (root)**. A push to `main` deploys. The monitor lives in `.github/`. |
 | [rafael-android](https://github.com/OriginalSolution/rafael-android) | Main Rafael app (Kotlin + Jetpack Compose, minSdk 26, target 35). | GitHub **pre-releases** tagged `vX.Y.Z-poc`, with asset **`Rafael-vX.Y.Z-poc.apk`**. Releases v0.1.0 to v0.5.1. |
 | [rafael-kids-browser](https://github.com/OriginalSolution/rafael-kids-browser) | Kids Browser (Kotlin + Compose, minSdk 26, target 35). | Pre-releases tagged `vX.Y.Z-poc`, with asset **`Rafael-Kids-Browser-vX.Y.Z-poc.apk`**. Releases v0.1.0 and v0.2.0. |
 
@@ -142,8 +142,7 @@ Never commit `local.properties`, `*.jks`, `keystore.properties`, `.env` files or
 ## 8. Open issues and pending decisions
 
 **Site**
-- The contact email **hello@userafael.com is a placeholder with no inbox.** The owner needs to choose: set up a mailbox or forwarding, or swap in another address.
-- The **privacy page needs a legal review** before submitting to Play.
+- The public contact and support email on the site is **meditusa2023@gmail.com** (a Medit inbox). Privacy policies: https://userafael.com/privacy/ (Rafael, adult app) and https://userafael.com/kids-browser/privacy/ (Kids Browser).
 - The download button shows the **"-poc"** version suffix.
 - Testimonials are empty. Only real ones may be added (see section 9.4).
 

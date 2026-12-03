@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Rafael Kids Browser</title>
+  <meta name="description" content="Privacy policy for Rafael Kids Browser: a filtered browser a parent installs on a child’s device. No ads, no account, and an optional Cloudflare check that is off unless a parent turns it on.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://userafael.com/kids-browser/privacy/">
+  <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg">
+  <meta property="og:title" content="Rafael Kids Browser privacy policy">
+  <meta property="og:image" content="https://userafael.com/assets/img/og-image.png">
+  <link rel="stylesheet" href="../../styles.css">
+  <style>
+    .doc { max-width: 760px; padding: 120px 0 80px; }
+    .doc h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); }
+    .doc h2 { font-size: 1.45rem; margin-top: 2em; }
+    .doc p, .doc li { color: var(--muted); }
+    .doc strong { color: var(--text); }
+    .doc .glass { padding: 24px 26px; margin: 26px 0; }
+    .doc .glass p { margin: 0; color: var(--text); font-weight: 600; }
+    .doc a { color: var(--accent-text); }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header scrolled">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../"><img src="../../assets/img/mark.svg" alt="" width="40" height="36"><span>Rafael</span></a>
+      <a class="btn btn-small" href="../../">Back to home</a>
+    </div>
+  </header>
+  <main id="main" class="wrap doc">
+    <p class="kicker">Privacy policy · Kids Browser</p>
+    <h1>A filtered browser for children, set up by a parent.</h1>
+    <p>Last updated: 3 December 2026</p>
+
+    <div class="glass"><p>Short version: there is no account, no ads and no analytics. Settings, the parent PIN and browsing history stay on the device. We don’t sell children’s data. An optional Cloudflare Family check, which is off unless a parent turns it on, sends site names — not a child’s name or email — to Cloudflare.</p></div>
+
+    <h2>Who we are</h2>
+    <p>Rafael Kids Browser is published by Medit USA LTD (“we”), Accra, Ghana. This policy covers the Rafael Kids Browser Android app (package <strong>com.userafael.kidsbrowser</strong>). The main Rafael app is a separate, adult product with <a href="../../privacy/">its own privacy policy</a>.</p>
+
+    <h2>What the app is</h2>
+    <p>Rafael Kids Browser is a filtered web browser that a parent or guardian installs on a child’s phone or tablet, and that the child uses. Protection is on from the first use: known adult sites are blocked, SafeSearch is locked on Google, Bing and DuckDuckGo, and there is no incognito mode. A parent can add extra blocked sites and words, and can optionally set up Locked mode (device-owner controls) so other browsers cannot be installed without the parent PIN.</p>
+    <p>No filter is perfect. It protects <strong>inside this browser only</strong>. Someone who can use another browser, or who can clear the app’s data, can get around it. The app does not claim otherwise.</p>
+    <p>The app is designed for children (from young children through early teens) and for the parents who set it up. It has no ads.</p>
+
+    <h2>Data stored on the device</h2>
+    <p>The parent PIN (stored as a one-way hash), protection settings, the parent’s extra block list, favourites, and local browsing history stay <strong>on the device</strong>. There is no parent account and no remote dashboard. We do not receive this information on our servers.</p>
+
+    <h2>Data that can leave the device</h2>
+    <p>We collect the minimum needed for the browser to work. In the current build:</p>
+    <ol>
+      <li><strong>Web pages the child opens.</strong> The browser fetches pages, images and scripts from the sites themselves, in the usual way a browser does. Those sites may see the device’s IP address and whatever that site collects under its own policy.</li>
+      <li><strong>Site logos for home-screen favourites.</strong> The app may fetch each favourite site’s own icon from that site (not from a third-party logo service) and cache it on the phone. Requests go through the same filter as the browser.</li>
+      <li><strong>Optional Cloudflare Family check, off unless a parent turns it on.</strong> If a parent enables this in the PIN-protected parent area, the app asks Cloudflare’s family DNS service (<strong>family.cloudflare-dns.com</strong>) whether a <strong>site name</strong> is filtered. That sends the site’s hostname to Cloudflare, not the child’s name, email or precise location. Cloudflare’s own privacy policy applies to that lookup. The built-in block lists still work if this check is off or unreachable. A parent can turn it off at any time.</li>
+      <li><strong>Search.</strong> Searches go to the parent-chosen engine (Google, Bing or DuckDuckGo) with SafeSearch forced on in the page address. What that engine collects is governed by that company’s policy. Other search engines are blocked.</li>
+    </ol>
+    <p>The current app does not include advertising SDKs, analytics SDKs, crash-reporting SDKs, or in-app billing. It does not use an advertising ID. WebView metrics are turned off.</p>
+
+    <h2>Children and parents</h2>
+    <p>This browser is meant to be set up by a parent or guardian and used by a child. We do not knowingly collect a child’s name, email, phone number, precise location or other contact details, and we do not sell children’s data. We do not use children’s data for advertising.</p>
+    <p>The only time site names may be sent to a company other than the site the child is visiting is if a parent turns on the optional Cloudflare Family check described above.</p>
+
+    <h2>Locked mode</h2>
+    <p>Locked mode is optional. The parent sets it up on a new or reset device (QR provisioning or a computer command). While it is on, Android device-owner rules can block app installs, hide other browsers, and turn off Bluetooth, USB file transfer and factory reset from Settings. The PIN turns Locked mode off. If the PIN is forgotten, a factory reset (from recovery, if still possible) may be the only way out. Locked mode does not send device information to us.</p>
+
+    <h2>Sharing and selling</h2>
+    <p>We do not sell data. We do not have a parent or child account to share. Hostnames sent to Cloudflare (only if a parent has turned that optional check on) are processed by Cloudflare to answer the family-filter lookup.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Uninstalling the app, or clearing its data, removes on-device settings, history and the PIN hash. If Locked mode is on, the parent may need to turn it off with the PIN before the app can be uninstalled.</p>
+    <p>Because we do not hold a copy of the child’s history on our servers, we cannot delete on-device data remotely. To ask us about this policy, email <a href="mailto:meditusa2023@gmail.com">meditusa2023@gmail.com</a>.</p>
+
+    <h2>This website</h2>
+    <p>userafael.com is hosted on GitHub Pages. We don’t use cookies, analytics or trackers. GitHub may keep standard server logs, such as IP addresses, for security. If you email us, we use your message only to reply.</p>
+
+    <h2>Changes</h2>
+    <p>If we add a parent account, analytics, ads, or any new data leaving the phone, we will update this policy and the Play Data safety form first, and we will change the date at the top of this page.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions, email <a href="mailto:meditusa2023@gmail.com">meditusa2023@gmail.com</a>.</p>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p class="fine">© 2026 Medit USA LTD. Take back control.</p>
+      <nav aria-label="Footer"><ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../privacy/">Rafael privacy</a></li>
+        <li><a href="../../kids-browser/privacy/">Kids Browser privacy</a></li>
+        <li><a href="mailto:meditusa2023@gmail.com">Contact</a></li>
+      </ul></nav>
+    </div>
+  </footer>
+</body>
+</html>

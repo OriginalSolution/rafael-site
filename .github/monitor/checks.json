@@ -6,9 +6,19 @@
       "contains": "Take back control"
     },
     {
-      "name": "Site: privacy page",
+      "name": "Site: privacy redirect",
       "url": "https://userafael.com/privacy.html",
       "contains": "Privacy"
+    },
+    {
+      "name": "Site: Rafael privacy policy",
+      "url": "https://userafael.com/privacy/",
+      "contains": "Your commitment stays on your phone"
+    },
+    {
+      "name": "Site: Kids Browser privacy policy",
+      "url": "https://userafael.com/kids-browser/privacy/",
+      "contains": "A filtered browser for children"
     }
   ],
   "optional_https": [

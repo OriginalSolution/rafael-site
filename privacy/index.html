@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Rafael</title>
+  <meta name="description" content="Rafael's privacy policy in plain words: no account, no ads, no analytics. Your commitment stays on your phone.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://userafael.com/privacy/">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <meta property="og:title" content="Rafael privacy policy">
+  <meta property="og:image" content="https://userafael.com/assets/img/og-image.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .doc { max-width: 760px; padding: 120px 0 80px; }
+    .doc h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); }
+    .doc h2 { font-size: 1.45rem; margin-top: 2em; }
+    .doc p, .doc li { color: var(--muted); }
+    .doc strong { color: var(--text); }
+    .doc .glass { padding: 24px 26px; margin: 26px 0; }
+    .doc .glass p { margin: 0; color: var(--text); font-weight: 600; }
+    .doc a { color: var(--accent-text); }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header scrolled">
+    <div class="wrap header-inner">
+      <a class="brand" href="../"><img src="../assets/img/mark.svg" alt="" width="40" height="36"><span>Rafael</span></a>
+      <a class="btn btn-small" href="../">Back to home</a>
+    </div>
+  </header>
+  <main id="main" class="wrap doc">
+    <p class="kicker">Privacy policy</p>
+    <h1>Your commitment stays on your phone.</h1>
+    <p>Last updated: 3 December 2026</p>
+
+    <div class="glass"><p>Short version: Rafael has no account, no sign-up, no ads and no analytics. We don’t collect, sell or share your commitment data. What you block, your schedules and your PIN stay on your device. The only request Rafael makes itself is a brief time check that sends no user data.</p></div>
+
+    <h2>Who we are</h2>
+    <p>Rafael is published by Medit USA LTD (“we”), Accra, Ghana. This policy covers the Rafael Android app (package <strong>app.rafael.poc</strong>) and this website. Rafael Kids Browser is a separate app with <a href="../kids-browser/privacy/">its own privacy policy</a>.</p>
+
+    <h2>What Rafael is</h2>
+    <p>Rafael is a voluntary timed-commitment tool. You choose apps, websites and phone numbers to restrict, and a fixed end time. After you activate a commitment, the app does not offer an early unlock. Emergency calling and essential phone functions stay available. Rafael is for your own use. It does not diagnose anything, and blocking is a support, not a cure.</p>
+    <p>Rafael is not perfect. On an ordinary phone, determined steps such as uninstalling the app, removing permissions, changing VPN or Private DNS settings, using safe mode, or a factory reset can still remove protection. The app will show you when protection is weakened rather than pretend you are protected.</p>
+
+    <h2>Data we collect</h2>
+    <p><strong>Rafael does not create an account, and it does not send your commitment, PIN, app list, website list, phone numbers, or browsing history to our servers.</strong> Settings, the hashed setup code, and the commitment stay on the device.</p>
+    <p>The only network use Rafael makes itself is a brief, anonymous time check: a HEAD request to <strong>https://www.gstatic.com/generate_204</strong> so the end time can be checked against a trusted clock if the phone’s clock is unreliable. That request <strong>sends no user data</strong> (no name, email, lists or identifiers that we create). The time server may see your IP address in the ordinary way any website would; we do not receive or store it.</p>
+    <p>Rafael does not include advertising SDKs, analytics SDKs, crash-reporting SDKs, or in-app billing in the current build.</p>
+
+    <h2>Permissions (on the device only)</h2>
+    <p>To enforce a commitment you have chosen, Rafael may ask Android for:</p>
+    <ul>
+      <li><strong>Usage access</strong>, to notice when a restricted app is opened.</li>
+      <li><strong>Display over other apps</strong>, to cover a restricted app.</li>
+      <li><strong>VPN</strong>, to filter website addresses you chose to restrict. The VPN runs on the phone and is not a commercial or privacy VPN; it does not send your traffic to us and does not hide your IP from sites you visit. It is a local DNS filter: blocked names are stopped on the device; other lookups are forwarded to your network’s normal DNS servers. If the phone has no DNS servers, Rafael may use a public resolver (Cloudflare 1.1.1.1 or Google 8.8.8.8) as a last resort. Rafael does not keep a history of the sites you visit.</li>
+      <li><strong>Accessibility</strong> (optional, for faster blocking), only to notice which app is in front so Rafael can cover apps you chose to restrict. It does not read what you type, passwords, or the content of other apps’ screens, and nothing from this service is sent off your device.</li>
+      <li><strong>Call screening</strong>, so numbers you chose to block can be screened, while emergency calling stays available.</li>
+      <li><strong>Notifications</strong>, <strong>run at startup</strong>, a <strong>foreground service</strong>, and optionally a <strong>battery-optimisation exemption</strong>, so protection can continue after a restart or while the screen is off.</li>
+      <li><strong>Contacts picker</strong> (optional): only the number you pick is saved, on your phone.</li>
+    </ul>
+    <p>You can refuse any of these. The app will then have weaker or no protection, and it will tell you that.</p>
+    <p>The setup code is stored as a one-way hash on the device (it cannot be read back). Forgetting the code does not end or shorten a commitment.</p>
+
+    <h2>Sharing and selling</h2>
+    <p>We do not sell your data. We do not share commitment data with third parties, because we do not receive it.</p>
+
+    <h2>This website</h2>
+    <p>userafael.com is hosted on GitHub Pages. We don’t use cookies, analytics or trackers. GitHub may keep standard server logs, such as IP addresses, for security. The download button asks GitHub which release is newest. If you email us, we use your message only to reply. If you share a story, we publish it only with your permission, and you can stay anonymous.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Because we do not hold your data on our servers, there is no account to delete with us. Uninstalling Rafael after your commitment ends, or clearing the app’s data in Android settings, removes what is stored on the phone. A factory reset also removes it.</p>
+
+    <h2>Children</h2>
+    <p>Rafael is intended for adults making a voluntary commitment. It is not directed at children under 18, and we do not knowingly collect information from children. Rafael Kids Browser is a separate app, with <a href="../kids-browser/privacy/">its own policy</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If we start collecting data, add ads or analytics, or change how the app works, we will update this policy and the Play Data safety form before that version is released, and we will change the date at the top of this page.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions, email <a href="mailto:meditusa2023@gmail.com">meditusa2023@gmail.com</a>.</p>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p class="fine">© 2026 Medit USA LTD. Take back control.</p>
+      <nav aria-label="Footer"><ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="../privacy/">Rafael privacy</a></li>
+        <li><a href="../kids-browser/privacy/">Kids Browser privacy</a></li>
+        <li><a href="mailto:meditusa2023@gmail.com">Contact</a></li>
+      </ul></nav>
+    </div>
+  </footer>
+</body>
+</html>
