@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T11:44:14Z",
+ "checked_at": "2026-12-10T03:23:07Z",
  "checks": [
   {
    "detail": "200",
@@ -22,7 +22,7 @@
    "ok": true
   },
   {
-   "detail": "200, certificate 63 days left",
+   "detail": "200, certificate 62 days left",
    "name": "Site: HTTPS",
    "ok": true
   },
@@ -42,10 +42,10 @@
    "ok": false
   }
  ],
- "consecutive_attention": 45,
+ "consecutive_attention": 46,
  "last_ok_at": "2026-11-15T07:35:21Z",
  "reason": "Android download: latest Rafael APK: releases API answered 404; last good Rafael-v0.5.1-poc.apk also fails (404); Android download: latest Rafael Kids Browser APK: releases API answered 404; last good Rafael-Kids-Browser-v0.2.0-poc.apk also fails (404)",
- "run": "https://github.com/OriginalSolution/rafael-site/actions/runs/48294367242",
+ "run": "https://github.com/OriginalSolution/rafael-site/actions/runs/48463928720",
  "service": "userafael.com",
  "status": "attention"
 }
