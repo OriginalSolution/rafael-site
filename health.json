@@ -1,30 +1,30 @@
 {
- "checked_at": "2026-12-18T22:13:01Z",
+ "checked_at": "2026-12-19T05:30:04Z",
  "checks": [
   {
-   "detail": "200",
+   "detail": "answered 403 (expected 200 with the page text) after 4 tries",
    "name": "Site: home page",
-   "ok": true
+   "ok": false
   },
   {
-   "detail": "200",
+   "detail": "answered 403 (expected 200 with the page text) after 4 tries",
    "name": "Site: privacy redirect",
-   "ok": true
+   "ok": false
   },
   {
-   "detail": "200",
+   "detail": "answered 403 (expected 200 with the page text) after 4 tries",
    "name": "Site: Rafael privacy policy",
-   "ok": true
+   "ok": false
   },
   {
-   "detail": "200",
+   "detail": "answered 403 (expected 200 with the page text) after 4 tries",
    "name": "Site: Kids Browser privacy policy",
-   "ok": true
+   "ok": false
   },
   {
-   "detail": "200, certificate 54 days left",
+   "detail": "answered 403 (expected 200 with the page text) after 4 tries",
    "name": "Site: HTTPS",
-   "ok": true
+   "ok": false
   },
   {
    "detail": "latest build built",
@@ -42,10 +42,10 @@
    "ok": false
   }
  ],
- "consecutive_attention": 61,
+ "consecutive_attention": 62,
  "last_ok_at": "2026-11-15T07:35:21Z",
- "reason": "Android download: latest Rafael APK: releases API answered 404; last good Rafael-v0.5.1-poc.apk also fails (404); Android download: latest Rafael Kids Browser APK: releases API answered 404; last good Rafael-Kids-Browser-v0.2.0-poc.apk also fails (404)",
- "run": "https://github.com/OriginalSolution/rafael-site/actions/runs/50399342460",
+ "reason": "Site: home page: answered 403 (expected 200 with the page text) after 4 tries; Site: privacy redirect: answered 403 (expected 200 with the page text) after 4 tries; Site: Rafael privacy policy: answered 403 (expected 200 with the page text) after 4 tries; Site: Kids Browser privacy policy: answered 403 (expected 200 with the page text) after 4 tries; Site: HTTPS: answered 403 (expected 200 with the page text) after 4 tries; Android download: latest Rafael APK: releases API answered 404; last good Rafael-v0.5.1-poc.apk also fails (404); Android download: latest Rafael Kids Browser APK: releases API answered 404; last good Rafael-Kids-Browser-v0.2.0-poc.apk also fails (404)",
+ "run": "https://github.com/OriginalSolution/rafael-site/actions/runs/50449101166",
  "service": "userafael.com",
  "status": "attention"
 }
