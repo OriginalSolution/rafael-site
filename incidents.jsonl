@@ -38,3 +38,7 @@
 {"at": "2026-12-19T12:34:20Z", "check": "Site: Rafael privacy policy", "detail": "failing since 2026-12-19T05:30:04Z", "kind": "resolved"}
 {"at": "2026-12-19T12:34:20Z", "check": "Site: Kids Browser privacy policy", "detail": "failing since 2026-12-19T05:30:04Z", "kind": "resolved"}
 {"at": "2026-12-19T12:34:20Z", "check": "Site: HTTPS", "detail": "failing since 2026-12-19T05:30:04Z", "kind": "resolved"}
+{"at": "2026-12-20T05:24:38Z", "check": "Site: home page", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
+{"at": "2026-12-20T05:24:38Z", "check": "Site: privacy redirect", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
+{"at": "2026-12-20T05:24:38Z", "check": "Site: Rafael privacy policy", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
+{"at": "2026-12-20T05:24:38Z", "check": "Site: Kids Browser privacy policy", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
