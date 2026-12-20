@@ -42,3 +42,8 @@
 {"at": "2026-12-20T05:24:38Z", "check": "Site: privacy redirect", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
 {"at": "2026-12-20T05:24:38Z", "check": "Site: Rafael privacy policy", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
 {"at": "2026-12-20T05:24:38Z", "check": "Site: Kids Browser privacy policy", "detail": "answered URLError: [Errno 101] Network is unreachable (expected 200 with the page text) after 4 tries", "kind": "opened"}
+{"at": "2026-12-20T12:39:43Z", "check": "Site: home page", "detail": "failing since 2026-12-20T05:24:38Z", "kind": "resolved"}
+{"at": "2026-12-20T12:39:43Z", "check": "Site: privacy redirect", "detail": "failing since 2026-12-20T05:24:38Z", "kind": "resolved"}
+{"at": "2026-12-20T12:39:43Z", "check": "Site: Rafael privacy policy", "detail": "failing since 2026-12-20T05:24:38Z", "kind": "resolved"}
+{"at": "2026-12-20T12:39:43Z", "check": "Site: Kids Browser privacy policy", "detail": "failing since 2026-12-20T05:24:38Z", "kind": "resolved"}
+{"at": "2026-12-20T12:39:43Z", "check": "guardian", "detail": "guardian-attention after 66 runs in attention: Android download: latest Rafael APK: releases API answered 404; last good Rafael-v0.5.1-poc.apk also fails (404); Android download: latest Rafael Kids Browser APK: releases API answered 404; last good Rafael-Kids-Browser-v0.2.0-poc.apk also fails (404)", "kind": "dispatch"}
