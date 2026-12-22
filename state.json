@@ -1,8 +1,12 @@
 {
- "consecutive_attention": 70,
+ "consecutive_attention": 71,
  "failing": {
   "Android download: latest Rafael APK": "2026-11-15T18:58:45Z",
-  "Android download: latest Rafael Kids Browser APK": "2026-11-15T18:58:45Z"
+  "Android download: latest Rafael Kids Browser APK": "2026-11-15T18:58:45Z",
+  "Site: Kids Browser privacy policy": "2026-12-22T14:27:03Z",
+  "Site: Rafael privacy policy": "2026-12-22T14:27:03Z",
+  "Site: home page": "2026-12-22T14:27:03Z",
+  "Site: privacy redirect": "2026-12-22T14:27:03Z"
  },
  "last_ok_at": "2026-11-15T07:35:21Z",
  "last_status": "attention"
